@@ -1,0 +1,4 @@
+/usr/src/cross_compile_starter/_CPack_Packages/win64/ZIP/hello-cross-compile-starter-1.0.0-win64/bin/hello.exe
+/usr/src/cross_compile_starter/_CPack_Packages/win64/ZIP/hello-cross-compile-starter-1.0.0-win64/bin/libstdc++-6.dll
+/usr/src/cross_compile_starter/_CPack_Packages/win64/ZIP/hello-cross-compile-starter-1.0.0-win64/bin/libgcc_s_seh-1.dll
+/usr/src/cross_compile_starter/_CPack_Packages/win64/ZIP/hello-cross-compile-starter-1.0.0-win64/bin/libwinpthread-1.dll

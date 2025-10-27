@@ -1,0 +1,7 @@
+set(CPACK_PACKAGE_NAME "hello-cross-compile-starter")
+set(CPACK_PACKAGE_VENDOR "John Sudol")
+set(CPACK_PACKAGE_VERSION "1.0.0")
+set(CPACK_PACKAGE_FILE_NAME "${CPACK_PACKAGE_NAME}-${CPACK_PACKAGE_VERSION}-win64")
+set(CPACK_GENERATOR "ZIP")
+include(CPack)
+

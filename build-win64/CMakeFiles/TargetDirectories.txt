@@ -1,0 +1,9 @@
+/usr/src/cross_compile_starter/build-win64/CMakeFiles/hello.dir
+/usr/src/cross_compile_starter/build-win64/CMakeFiles/package.dir
+/usr/src/cross_compile_starter/build-win64/CMakeFiles/package_source.dir
+/usr/src/cross_compile_starter/build-win64/CMakeFiles/edit_cache.dir
+/usr/src/cross_compile_starter/build-win64/CMakeFiles/rebuild_cache.dir
+/usr/src/cross_compile_starter/build-win64/CMakeFiles/list_install_components.dir
+/usr/src/cross_compile_starter/build-win64/CMakeFiles/install.dir
+/usr/src/cross_compile_starter/build-win64/CMakeFiles/install/local.dir
+/usr/src/cross_compile_starter/build-win64/CMakeFiles/install/strip.dir
