@@ -1,4 +1,4 @@
-# Install script for directory: /usr/src/cross_compile_starter
+# Install script for directory: /usr/src/protobuf_starter
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -38,21 +38,13 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "/usr/src/cross_compile_starter/build-win64/hello.exe")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "/usr/src/protobuf_starter/build-win64/hello.exe")
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/bin/hello.exe" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/bin/hello.exe")
     if(CMAKE_INSTALL_DO_STRIP)
       execute_process(COMMAND "/usr/bin/x86_64-w64-mingw32-strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/bin/hello.exe")
     endif()
   endif()
-endif()
-
-if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE FILE FILES
-    "/usr/lib/gcc/x86_64-w64-mingw32/10-win32/libstdc++-6.dll"
-    "/usr/lib/gcc/x86_64-w64-mingw32/10-win32/libgcc_s_seh-1.dll"
-    "/usr/x86_64-w64-mingw32/lib/libwinpthread-1.dll"
-    )
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -63,5 +55,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/usr/src/cross_compile_starter/build-win64/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/usr/src/protobuf_starter/build-win64/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

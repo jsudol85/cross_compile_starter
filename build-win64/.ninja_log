@@ -1,3 +1,7 @@
 # ninja log v6
-2	1138	1761564310948150627	CMakeFiles/hello.dir/src/main.cpp.obj	b7c099985538dfd1
-1139	1174	1761564312088283040	hello.exe	8d978e0d7cc70483
+2	9	1762041522814016731	/usr/src/protobuf_starter/src/gen/hello.pb.cc	77730f4a73118bc1
+2	9	1762041522814016731	/usr/src/protobuf_starter/src/gen/hello.pb.h	77730f4a73118bc1
+10	3476	1762041522818016942	CMakeFiles/helloworld_proto.dir/src/gen/hello.pb.cc.obj	61232c7fa6e9d948
+3477	3491	1762041526282199788	libhelloworld_proto.a	389ac4915bebf70f
+10	4157	1762041522818016942	CMakeFiles/hello.dir/src/main.cpp.obj	cd48720734ea5259
+4157	4752	1762041526962235186	hello.exe	65a053dace18488b
